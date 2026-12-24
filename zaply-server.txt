@@ -1,0 +1,4 @@
+zaply-pointer-v1
+url=https://poultry-diff-porter-hills.trycloudflare.com
+ts=1798149673496
+sig=MEYCIQC1kSwSJKKskZO0CBQ+Jim8sMpzuaLgff1y1Uc2GJ+9KQIhALa4eVXVFyXuSF+JJZ6KF6QzEFoTv8k0uCHuauPYVAtv
