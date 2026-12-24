@@ -1,4 +1,4 @@
 zaply-pointer-v1
-url=https://wines-carey-creation-scanners.trycloudflare.com
-ts=1798151067544
-sig=MEUCIQDqeFyXjv51GEDxPjxVABS6F0yQeC7apATL4PC7QIwO5QIgCm3njg/jO05A8+VMxaltfRlccWcbopDPhcJJEpVrvs8=
+url=https://legacy-quantum-highly-motion.trycloudflare.com
+ts=1798152670407
+sig=MEYCIQC6A/5BoSJn0OKjsdNXaqob/eGN88LViCC93h+a0VxsfwIhANtDzEWh7Nx6gIonADRSy0Nu/dm0MwcZBeMagpCn0i2O
